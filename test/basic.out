@@ -1,0 +1,24 @@
+== zip
+  adding: d
+  adding: d/a.txt
+  adding: d/sub
+  adding: d/sub/b & c.txt
+rc 0
+0 d/ 
+7 d/a.txt 
+0 d/sub/ 
+3 d/sub/b & c.txt
+10  
+0 d/ 
+7 d/a.txt 
+0 d/sub/ 
+3 d/sub/b & c.txt
+7 e.txt 
+17  
+== unzip
+Archive:  t.zip
+   creating: d/
+  inflating: d/a.txt
+   creating: d/sub/
+  inflating: d/sub/b & c.txt
+  inflating: e.txt
