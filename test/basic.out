@@ -22,3 +22,19 @@ Archive:  t.zip
    creating: d/sub/
   inflating: d/sub/b & c.txt
   inflating: e.txt
+rc 0
+ok extracted
+ok name with ampersand
+ok -n kept
+ok -o replaced
+unzip:  cannot find or open nosuch.zip, nosuch.zip.zip or nosuch.zip.ZIP.
+rc 9
+zip error: Nothing to do! (t2.zip)
+rc 12
+== tar
+d/
+d/a.txt
+d/skip.log
+d/sub/
+d/sub/b & c.txt
+ok tar round trip
